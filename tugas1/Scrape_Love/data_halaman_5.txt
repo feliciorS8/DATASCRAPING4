@@ -1,0 +1,3 @@
+Log Data Scraping
+Target URL: https://quotes.toscrape.com/tag/love/
+Data halaman ke-5 berhasil di-generate.
